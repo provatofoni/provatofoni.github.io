@@ -1,0 +1,106 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Provatofoni</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0d0d0d">
+  <link rel="apple-touch-icon" href="icon.png">
+  <style>
+    body {
+      background-color: #0d0d0d;
+      color: #e0e0e0;
+      font-family: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, monospace;
+      max-width: 650px;
+      margin: 0 auto;
+      padding: 25px 15px;
+      line-height: 1.6;
+    }
+    header {
+      border-bottom: 1px solid #333;
+      padding-bottom: 15px;
+      margin-bottom: 30px;
+    }
+    h1 {
+      font-size: 1.4rem;
+      margin: 0 0 5px 0;
+      letter-spacing: 1px;
+    }
+    .subtitle {
+      color: #888;
+      font-size: 0.85rem;
+      margin: 0;
+    }
+    .post {
+      border: 1px solid #262626;
+      background-color: #141414;
+      padding: 18px;
+      margin-bottom: 20px;
+      border-radius: 4px;
+    }
+    .date {
+      color: #666;
+      font-size: 0.8rem;
+      display: block;
+      margin-bottom: 4px;
+    }
+    h2 {
+      font-size: 1.1rem;
+      margin: 0 0 10px 0;
+      color: #fff;
+    }
+    p {
+      font-size: 0.9rem;
+      margin: 0 0 15px 0;
+      color: #bbb;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #e0e0e0;
+      color: #0d0d0d;
+      text-decoration: none;
+      padding: 8px 14px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      border-radius: 2px;
+    }
+    .btn:hover {
+      background-color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Provatofoni<br>
+    Xenia Agapene and Eremites Katoteros</h1>
+    <p class="subtitle">FLAC audio file</p>
+  </header>
+
+  <main>
+    <!-- New music: Copy from here... -->
+    <article class="post">
+      <span class="date">2026-12-06</span>
+      <h2>02. New track title</h2>
+      <p>Description about audio FLAC</p>
+      <a href="Google-Drive Link" target="_blank" class="btn">↓ FLAC Download (24-bit)</a>
+    </article>
+    <!-- ...To this place... -->
+
+    <article class="post">
+      <span class="date">2026-11-28</span>
+      <h2>01. 1st demo</h2>
+      <p>1st Description.</p>
+      <a href="Google-Drive Link" target="_blank" class="btn">↓ FLAC Download (37,5 MB)</a>
+    </article>
+  </main>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
